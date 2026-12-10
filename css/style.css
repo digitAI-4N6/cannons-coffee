@@ -58,6 +58,10 @@ body {
   margin: 0 auto;
 }
 
+.formContainer {
+  color: var(--White);
+}
+
 h1 {
   font-size: var(--h1-font-size);
   line-height: var(--heading-line-height);

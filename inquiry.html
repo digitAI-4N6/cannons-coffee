@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/custom-inquiry.js" defer></script>
+    <title>Inquiry</title>
+  </head>
+  <body>
+    <div>
+      <header>
+        <img
+          src="images/logo-nav.png"
+          class="logo"
+          alt="Cannons Coffee Logo, Beans of Joy"
+        />
+        <h1>Cannons Coffee</h1>
+        <nav>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="./latte.html">Coffee</a></li>
+            <li><a href="https://biggby.com/">About</a></li>
+            <li><a href="mailto:example@example.com">Contact</a></li>
+          </ul>
+        </nav>
+      </header>
+      <form id="form">
+        <div>
+          <label for="name">Name:</label>
+          <input type="text" name="name" id="name" />
+        </div>
+        <br />
+        <div>
+          <label for="email">Email:</label>
+          <input type="email" name="email" id="email" />
+        </div>
+        <br />
+        <div>
+          <label for="phone">Phone:</label>
+          <input type="tel" name="phone" id="phone" />
+        </div>
+        <br />
+        <div>
+          <label for="comments">Comments:</label><br />
+          <textarea id="comments" name="comments" rows="4" cols="40"></textarea>
+        </div>
+        <br />
+        <label for="coffee">Favorite Coffee:</label>
+        <select name="coffee" id="coffee">
+          <option value="">--Please Select Your Favorite Coffee--</option>
+          <option value="French Vanilla">French Vanilla</option>
+          <option value="Mocha">Mocha</option>
+          <option value="Coffee-flavored Coffee">Coffee-flavored Coffee</option>
+        </select>
+        <br />
+        <br />
+        <fieldset>
+          <legend>Would you like to buy coffee or seek employment?</legend>
+          <label
+            ><input
+              type="radio"
+              name="coffeeOrEmployment"
+              id="Coffee"
+              value="Coffee"
+            />Coffee</label
+          >
+          <label
+            ><input
+              type="radio"
+              name="coffeeOrEmployment"
+              id="Employment"
+              value="Employment"
+            />Employment</label
+          >
+        </fieldset>
+        <br />
+        <button type="submit">Submit</button>
+      </form>
+      <div class="formContainer"></div>
+      <footer>
+        <img
+          src="images/logo-footer.png"
+          alt="Cannons Coffee, Beans of Joy! Est. 2014"
+        />
+        <p>&copy; 2026 Cannons Coffee. All Rights Reserved.</p>
+      </footer>
+    </div>
+  </body>
+</html>
